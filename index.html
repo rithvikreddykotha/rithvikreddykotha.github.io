@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- IE=edge removed: IE is end-of-life, the meta has no effect in modern browsers -->
+
+    <!-- SEO Meta Tags -->
+    <title>Rithvik Kotha | Data &amp; AI Engineer</title>
+    <meta name="description"
+        content="Personal portfolio of Rithvik Kotha — Data Engineer, AI/ML enthusiast, and cloud architect specialising in Azure, Synapse, Python, and modern data pipelines." />
+    <meta name="keywords"
+        content="Rithvik Kotha, Data Engineer, AI, Machine Learning, Azure, Synapse, Python, SQL, Portfolio" />
+    <meta name="author" content="Rithvik Kotha" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#4f6d7a" />
+
+    <!-- Open Graph / Social Preview — absolute URLs required for OG cards -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rithvik-kotha.github.io/" />
+    <meta property="og:title" content="Rithvik Kotha | Data &amp; AI Engineer" />
+    <meta property="og:description"
+        content="Transforming raw data into scalable intelligence — cloud pipelines, ML models, and elegant analytics." />
+    <meta property="og:image" content="https://rithvik-kotha.github.io/images/profile.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rithvik Kotha | Data &amp; AI Engineer" />
+    <meta name="twitter:description"
+        content="Transforming raw data into scalable intelligence — cloud pipelines, ML models, and elegant analytics." />
+    <meta name="twitter:image" content="https://rithvik-kotha.github.io/images/profile.png" />
+
+    <!-- Preload LCP image so the browser fetches it as early as possible -->
+    <link rel="preload" as="image" href="images/profile.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Only the weights actually used are loaded (reduced from 10 variants to 6) -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome Icons — SRI hash present -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plh7eecsDa0M9GbFtMmdz1GKNK4JQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- AOS Animations
+         TODO: Add integrity hash from https://www.srihash.org for supply-chain protection -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" crossorigin="anonymous"
+        referrerpolicy="no-referrer" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Skip to main content — first focusable element for keyboard/screen-reader users -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ===================== LOADING SCREEN ===================== -->
+    <div id="loader" class="loader" aria-hidden="true">
+        <div class="loader-inner">
+            <div class="loader-ring"></div>
+            <span class="loader-text">RK</span>
+        </div>
+    </div>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <!-- role="banner" removed — implicit for <header> as direct child of <body> -->
+    <header id="navbar" class="navbar">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a href="#hero" class="nav-logo" aria-label="Rithvik Kotha home">
+                <i class="fa-solid fa-quote-left nav-quote-icon" aria-hidden="true"></i>
+                <span class="nav-quote-text">Build things that matter.</span>
+            </a>
+            <ul class="nav-links" id="navLinks" role="list">
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#timeline" class="nav-link" data-section="timeline">Journey</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="hamburger" id="hamburger" aria-label="Open mobile menu" aria-expanded="false"
+                    aria-controls="navLinks">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ===================== HERO ===================== -->
+        <section id="hero" class="hero" aria-label="Hero introduction">
+
+            <div class="hero-layout">
+                <!-- Left: text -->
+                <div class="hero-content">
+                    <p class="hero-greeting">Hello, I'm</p>
+                    <h1 class="hero-name">Rithvik Kotha</h1>
+                    <div class="hero-tagline">
+                        <span class="tagline-prefix">I build </span>
+                        <!-- aria-live fires only when a complete phrase is set by JS -->
+                        <span id="typedText" class="typed-text" aria-live="off" aria-atomic="true"></span>
+                        <!-- typed-cursor span removed — cursor is now a CSS ::after pseudo-element -->
+                    </div>
+                    <p class="hero-subtext">
+                        Data Engineer &amp; AI Architect crafting scalable pipelines,
+                        intelligent models, and cloud-native analytics solutions.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Let's Connect</a>
+                    </div>
+                    <div class="hero-scroll" aria-hidden="true">
+                        <div class="scroll-indicator">
+                            <div class="scroll-dot"></div>
+                        </div>
+                        <span>Scroll to explore</span>
+                    </div>
+                </div>
+                <!-- Right: profile photo — aria-hidden removed; the alt text is meaningful -->
+                <div class="hero-photo-wrap">
+                    <div class="hero-photo-frame">
+                        <img src="images/profile.png" alt="Rithvik Kotha" class="hero-photo" width="420" height="420" />
+                        <div class="hero-photo-ring" aria-hidden="true"></div>
+                        <div class="hero-photo-ring hero-photo-ring--2" aria-hidden="true"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ABOUT ===================== -->
+        <section id="about" class="about section" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">01 / About</span>
+                    <h2 id="about-heading" class="section-title">The Engineer Behind the Data</h2>
+                </div>
+                <div class="about-grid">
+                    <!-- Left: bio & stats -->
+                    <div class="about-text" data-aos="fade-right" data-aos-delay="100">
+                        <p class="about-bio">
+                            I'm a <strong>Data Engineer &amp; AI practitioner</strong> with a passion for turning
+                            complex, unstructured data into scalable, intelligent systems. With deep expertise in
+                            <strong>Azure cloud services, Apache Spark, Python, and SQL</strong>, I design
+                            end-to-end data platforms that power real-time analytics and machine learning at scale.
+                        </p>
+                        <p class="about-bio">
+                            Currently focused on building <strong>agentic AI pipelines</strong>, lakehouse
+                            architectures, and predictive health analytics. I love the intersection of data
+                            engineering and applied ML — where infrastructure meets intelligence.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Production Grade Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">15+</span>
+                                <span class="stat-label">Projects Shipped</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">3</span>
+                                <span class="stat-label">Cloud Certifications</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right: tech stack -->
+                    <div class="about-tech-column" data-aos="fade-left" data-aos-delay="150">
+                        <h3 class="tech-stack-heading">Tech Stack</h3>
+                        <div class="tech-stack" role="list" aria-label="Technology skills">
+                            <div class="tech-item" role="listitem" title="Python">
+                                <!-- Icons with adjacent text must be aria-hidden to avoid double-announcements -->
+                                <i class="fa-brands fa-python tech-icon" aria-hidden="true"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="tech-item" role="listitem" title="Microsoft Azure">
+                                <i class="fa-solid fa-cloud tech-icon" aria-hidden="true"></i>
+                                <span>Azure</span>
+                            </div>
+                            <div class="tech-item" role="listitem" title="Synapse Analytics">
+                                <i class="fa-solid fa-bolt tech-icon" aria-hidden="true"></i>
+                                <span>Synapse</span>
+                            </div>
+                            <div class="tech-item" role="listitem" title="SQL">
+                                <i class="fa-solid fa-database tech-icon" aria-hidden="true"></i>
+                                <span>SQL</span>
+                            </div>
+                            <div class="tech-item" role="listitem" title="Apache Spark">
+                                <i class="fa-solid fa-fire tech-icon" aria-hidden="true"></i>
+                                <span>Spark</span>
+                            </div>
+                            <div class="tech-item" role="listitem" title="Machine Learning">
+                                <i class="fa-solid fa-brain tech-icon" aria-hidden="true"></i>
+                                <span>ML/AI</span>
+                            </div>
+                            <div class="tech-item" role="listitem" title="Git">
+                                <i class="fa-brands fa-git-alt tech-icon" aria-hidden="true"></i>
+                                <span>Git</span>
+                            </div>
+                            <div class="tech-item" role="listitem" title="Docker">
+                                <i class="fa-brands fa-docker tech-icon" aria-hidden="true"></i>
+                                <span>Docker</span>
+                            </div>
+                            <div class="tech-item" role="listitem" title="Power BI">
+                                <i class="fa-solid fa-chart-bar tech-icon" aria-hidden="true"></i>
+                                <span>Power BI</span>
+                            </div>
+                            <div class="tech-item" role="listitem" title="Databricks">
+                                <i class="fa-solid fa-layer-group tech-icon" aria-hidden="true"></i>
+                                <span>Databricks</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CAREER TIMELINE ===================== -->
+        <section id="timeline" class="timeline-section section" aria-labelledby="timeline-heading">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">02 / Journey</span>
+                    <h2 id="timeline-heading" class="section-title">Career &amp; Education</h2>
+                </div>
+                <div class="timeline" role="list" aria-label="Career timeline">
+
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="50" role="listitem">
+                        <div class="timeline-dot timeline-dot--edu" aria-hidden="true">
+                            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                        </div>
+                        <div class="timeline-connector" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-card-header">
+                                <div>
+                                    <span class="timeline-date">2024 – 2027</span>
+                                    <h3 class="timeline-role">B.Tech Computer Science</h3>
+                                    <span class="timeline-company">
+                                        <i class="fa-solid fa-university" aria-hidden="true"></i>
+                                        <!-- TODO: Replace with real university name -->
+                                        University (Expected Graduation 2027)
+                                    </span>
+                                </div>
+                                <span class="timeline-badge timeline-badge--edu">Education</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Studying algorithms, data structures, database systems, machine learning fundamentals,
+                                and cloud computing. Active member of the data science and AI student clubs.
+                            </p>
+                            <div class="timeline-tags" aria-label="Topics studied">
+                                <span class="tag">Python</span>
+                                <span class="tag">SQL</span>
+                                <span class="tag">Data Structures</span>
+                                <span class="tag">ML Fundamentals</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="100" role="listitem">
+                        <div class="timeline-dot" aria-hidden="true">
+                            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                        </div>
+                        <div class="timeline-connector" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-card-header">
+                                <div>
+                                    <span class="timeline-date">2026 – Present</span>
+                                    <h3 class="timeline-role">Data Analyst Intern</h3>
+                                    <span class="timeline-company">
+                                        <i class="fa-solid fa-building" aria-hidden="true"></i>
+                                        <!-- TODO: Replace with real company name and location -->
+                                        Company Name, Location
+                                    </span>
+                                </div>
+                                <span class="timeline-badge timeline-badge--work">Internship</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Analysing large datasets to surface actionable business insights. Building interactive
+                                Power BI dashboards and writing optimised SQL queries for stakeholder reporting.
+                            </p>
+                            <div class="timeline-tags" aria-label="Technologies used">
+                                <span class="tag">Power BI</span>
+                                <span class="tag">SQL</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">Excel</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PROJECTS ===================== -->
+        <section id="projects" class="projects section" aria-labelledby="projects-heading">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">03 / Projects</span>
+                    <h2 id="projects-heading" class="section-title">Featured Work</h2>
+                </div>
+                <div class="projects-grid" role="list">
+
+                    <article class="project-card" data-aos="fade-up" data-aos-delay="50" role="listitem">
+                        <div class="project-card-img">
+                            <div class="project-img-placeholder project-img-1" role="img"
+                                aria-label="Azure Lakehouse Pipeline project preview">
+                                <i class="fa-solid fa-database project-icon" aria-hidden="true"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <!-- TODO: Replace href="#" with real GitHub URL -->
+                                    <a href="#" class="project-link"
+                                        aria-label="GitHub repository for Azure Lakehouse Pipeline — coming soon"
+                                        aria-disabled="true" tabindex="-1" rel="noopener noreferrer">
+                                        <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                    </a>
+                                    <!-- TODO: Replace href="#" with real demo URL -->
+                                    <a href="#" class="project-link project-link--demo"
+                                        aria-label="Live demo for Azure Lakehouse Pipeline — coming soon"
+                                        aria-disabled="true" tabindex="-1" rel="noopener noreferrer">
+                                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <div class="project-card-header-row">
+                                <h3 class="project-title">Azure Lakehouse Pipeline</h3>
+                                <span class="project-year">2024</span>
+                            </div>
+                            <p class="project-desc">
+                                End-to-end medallion lakehouse on Azure Synapse &amp; Delta Lake ingesting 50M+ daily
+                                records with automated schema evolution, incremental loads, and SLA monitoring.
+                            </p>
+                            <div class="project-tags" aria-label="Project technologies">
+                                <span class="tag tag--accent">PySpark</span>
+                                <span class="tag">Azure Synapse</span>
+                                <span class="tag">Delta Lake</span>
+                                <span class="tag">ADF</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-aos="fade-up" data-aos-delay="100" role="listitem">
+                        <div class="project-card-img">
+                            <div class="project-img-placeholder project-img-2" role="img"
+                                aria-label="Predictive Health Analytics project preview">
+                                <i class="fa-solid fa-heart-pulse project-icon" aria-hidden="true"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <!-- TODO: Replace href="#" with real GitHub URL -->
+                                    <a href="#" class="project-link"
+                                        aria-label="GitHub repository for Predictive Health Analytics — coming soon"
+                                        aria-disabled="true" tabindex="-1" rel="noopener noreferrer">
+                                        <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                    </a>
+                                    <!-- TODO: Replace href="#" with real demo URL -->
+                                    <a href="#" class="project-link project-link--demo"
+                                        aria-label="Live demo for Predictive Health Analytics — coming soon"
+                                        aria-disabled="true" tabindex="-1" rel="noopener noreferrer">
+                                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <div class="project-card-header-row">
+                                <h3 class="project-title">Predictive Health Analytics</h3>
+                                <span class="project-year">2024</span>
+                            </div>
+                            <p class="project-desc">
+                                ML platform for biomarker-based health risk prediction integrating wearable data,
+                                HRV, sleep stages, and lab results. XGBoost + SHAP for explainable insights.
+                            </p>
+                            <div class="project-tags" aria-label="Project technologies">
+                                <span class="tag tag--accent">Python</span>
+                                <span class="tag">XGBoost</span>
+                                <span class="tag">SHAP</span>
+                                <span class="tag">FastAPI</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-aos="fade-up" data-aos-delay="150" role="listitem">
+                        <div class="project-card-img">
+                            <div class="project-img-placeholder project-img-3" role="img"
+                                aria-label="Real-time Event Streaming project preview">
+                                <i class="fa-solid fa-bolt project-icon" aria-hidden="true"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <!-- TODO: Replace href="#" with real GitHub URL -->
+                                    <a href="#" class="project-link"
+                                        aria-label="GitHub repository for Real-time Event Streaming — coming soon"
+                                        aria-disabled="true" tabindex="-1" rel="noopener noreferrer">
+                                        <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                    </a>
+                                    <!-- TODO: Replace href="#" with real demo URL -->
+                                    <a href="#" class="project-link project-link--demo"
+                                        aria-label="Live demo for Real-time Event Streaming — coming soon"
+                                        aria-disabled="true" tabindex="-1" rel="noopener noreferrer">
+                                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <div class="project-card-header-row">
+                                <h3 class="project-title">Real-time Event Streaming</h3>
+                                <span class="project-year">2023</span>
+                            </div>
+                            <p class="project-desc">
+                                High-throughput event processing platform on Azure Event Hubs with Stream Analytics
+                                &amp; Power BI dashboards, achieving sub-500ms latency for 100K+ events/sec.
+                            </p>
+                            <div class="project-tags" aria-label="Project technologies">
+                                <span class="tag tag--accent">Event Hubs</span>
+                                <span class="tag">Kafka</span>
+                                <span class="tag">Stream Analytics</span>
+                                <span class="tag">Power BI</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTACT ===================== -->
+        <section id="contact" class="contact section" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-label">04 / Contact</span>
+                    <h2 id="contact-heading" class="section-title">Let's Talk</h2>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-text" data-aos="fade-right" data-aos-delay="100">
+                        <p class="contact-headline">Open to opportunities &amp; collaborations</p>
+                        <p class="contact-subtext">
+                            Whether you have a data challenge to solve, an AI project to build,
+                            or just want to connect — my inbox is always open.
+                        </p>
+                        <!-- TODO: Replace with your real email address before deploying -->
+                        <a href="mailto:rithvik.kotha@email.com" class="contact-email-btn"
+                            aria-label="Send email to Rithvik Kotha">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            rithvik.kotha@email.com
+                        </a>
+                        <div class="social-links" aria-label="Social media links">
+                            <a href="https://github.com/rithvik-kotha" class="social-btn" target="_blank"
+                                rel="noopener noreferrer" aria-label="Visit Rithvik's GitHub profile">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://linkedin.com/in/rithvik-kotha" class="social-btn" target="_blank"
+                                rel="noopener noreferrer" aria-label="Visit Rithvik's LinkedIn profile">
+                                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="mailto:rithvik.kotha@email.com" class="social-btn" rel="noopener noreferrer"
+                                aria-label="Send Rithvik an email">
+                                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                <span>Email</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-form-card" data-aos="fade-left" data-aos-delay="150">
+                        <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+                            <div class="form-group">
+                                <label for="contactName" class="form-label">Name</label>
+                                <input type="text" id="contactName" name="name" class="form-input"
+                                    placeholder="Your name" required autocomplete="name" aria-required="true"
+                                    aria-describedby="nameError" />
+                                <span class="form-error" id="nameError" aria-live="polite" role="alert"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail" class="form-label">Email</label>
+                                <input type="email" id="contactEmail" name="email" class="form-input"
+                                    placeholder="your@email.com" required autocomplete="email" aria-required="true"
+                                    aria-describedby="emailError" />
+                                <span class="form-error" id="emailError" aria-live="polite" role="alert"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactMessage" class="form-label">Message</label>
+                                <textarea id="contactMessage" name="message" class="form-input form-textarea"
+                                    placeholder="Tell me what you're working on..." required rows="5"
+                                    aria-required="true" aria-describedby="messageError"></textarea>
+                                <span class="form-error" id="messageError" aria-live="polite" role="alert"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message
+                            </button>
+                            <div class="form-success" id="formSuccess" role="alert" aria-live="polite" hidden>
+                                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                                Message sent! I'll get back to you soon.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <!-- role="contentinfo" removed — implicit for <footer> as direct child of <body> -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-copy">
+                &copy; <span id="currentYear"></span> Rithvik Kotha. Crafted with
+                <!-- aria-hidden on decorative icon; screen readers read "love" from surrounding text -->
+                <i class="fa-solid fa-heart footer-heart" aria-hidden="true"></i>
+                <span class="visually-hidden">love</span> &amp; curiosity.
+            </p>
+            <!-- btn-primary removed — footer-back-top has its own complete styles -->
+            <a href="#hero" class="footer-back-top" aria-label="Back to top">
+                <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- AOS Library — add integrity hash from srihash.org for supply-chain protection -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" crossorigin="anonymous"
+        referrerpolicy="no-referrer" defer></script>
+    <!-- Main Script -->
+    <script src="script.js" defer></script>
+</body>
+
+</html>
